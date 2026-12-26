@@ -208,6 +208,8 @@ These agents search the open web and are not built for literature reviews, but p
 - [lit-review-agent-tools](https://github.com/brycewang-stanford/lit-review-agent-tools) covers open-source agents, skills and MCP servers, with the maintenance status of each
 - [awesome-evidence-synthesis](https://github.com/evidencesynthesis-tools/awesome-evidence-synthesis) covers open-source tools for systematic reviews and meta-analysis, including the statistics
 - [awesome-systematic-reviews](https://github.com/pawljmlo/awesome-systematic-reviews) covers guidance, reporting checklists and datasets
+- [awesome-ai-research-tools](https://github.com/0x11c11e/awesome-ai-research-tools) covers AI tools for the whole of research, from finding papers to writing, data analysis and publishing
+- [Awesome-Auto-Research-Tools](https://github.com/handsome-rich/Awesome-Auto-Research-Tools) covers systems that automate research, including literature synthesis, experiments and academic writing
 - [Awesome-Deep-Research](https://github.com/DavidZWZ/Awesome-Deep-Research) covers general deep research agents and how they are trained
 
 ## Contributing
